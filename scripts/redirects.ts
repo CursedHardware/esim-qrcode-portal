@@ -17,6 +17,8 @@ const redirects: Record<string, string> = {
   // from Vodafone UK
   'vdf/uk': '1$vfgb.idemia.io$',
   'vdf/uk-alt': '1$vuk-gto.prod.ondemandconnectivity.com$',
+  // from Deutsche Telekom
+  'dtag': '1$sm-v4-016-dea-gtm.pr.go-esim.com$',
   // Japan specific
   'docomo': '1$sm-v4-004-a-gtm.pr.go-esim.com$',
   'kddi-1': '1$sm-v4-012-a-gtm.pr.go-esim.com$',
